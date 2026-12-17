@@ -2,6 +2,10 @@
 
 A benchmark report with reproducible overnight energy calculations from the **October 2026 EPCC Cluster Challenge** on Cirrus. The work progressed from HPCG 3.1 setup and smoke tests through compiler/MPI/OpenMP diagnostics, an autonomous performance-guided campaign, official-duration weak scaling, and later team experiments on reduced active-core counts.
 
+## Competition context
+
+This benchmarking was part of the online rounds. Team Absolute Zero, representing Queen's University Belfast, went on to finish fourth of eight finalist teams at the CIUK 2026 finals in Manchester on 3–4 December 2026, and placed joint first in the Alces MIST Challenge there with 94 out of 100. These are team results; the benchmark claims below are separate.
+
 ## Official-duration performance
 
 Michael's CCE 19 reference campaign used **144 MPI ranks × 1 OpenMP thread per node**, local **128×128×136** grids and **320864256 equations/node**:
